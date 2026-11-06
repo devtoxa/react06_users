@@ -28,20 +28,29 @@ function UserList() {
     <table className="UserList table table-striped-columns">
       <thead class="table-primary text-white">
         <tr className="User">
+          <th></th>
+          <th></th>
+          <th></th>
+          <th colspan="6" class="table-success">address</th>
+          <th></th>
+          <th></th>
+          <th colspan="3" class="table-warning">company</th>
+        </tr>
+        <tr className="User">
           <th>id</th>
           <th>name</th>
           <th>email</th>
-          <th>address.street</th>
-          <th>address.suite</th>
-          <th>address.city</th>
-          <th>address.zipcode</th>
-          <th>address.geo.lat</th>
-          <th>address.geo.lng</th>
+          <th class="table-success">street</th>
+          <th class="table-success">suite</th>
+          <th class="table-success">city</th>
+          <th class="table-success">zipcode</th>
+          <th class="table-success">geo.lat</th>
+          <th class="table-success">geo.lng</th>
           <th>phone</th>
           <th>website</th>
-          <th>company.name</th>
-          <th>company.catchPhrase</th>
-          <th>company.bs</th>
+          <th class="table-warning">name</th>
+          <th class="table-warning">catchPhrase</th>
+          <th class="table-warning">bs</th>
         </tr>
       </thead>
       <tbody>
